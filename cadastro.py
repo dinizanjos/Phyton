@@ -15,4 +15,3 @@ else:
     status = "reprovado"
 
 print ("O aluno", nome, "tem", idade, "anos, realiza o curso de", curso, "possui a média", media, "e foi", status)
-git add
