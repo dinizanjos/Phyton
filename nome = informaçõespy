@@ -1,0 +1,12 @@
+nome = "Gabriel"
+idade = 29
+
+print (type(idade))
+print (type(nome))
+
+nome = input("Digite o seu nome: ")
+
+
+idade = int(input("Digite a sua idade: "))
+altura = float (input("Digite a sua altura: "))
+print ("Ola", nome , "Sua idade e de", idade, "e sua altura e de", altura)
